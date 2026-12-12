@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Connects</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <div class="logo">Campus Connects</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#post-experience">Share Experience</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Learn from Seniors. Crack Your Dream Offer.</h1>
+
+        <p>
+            Explore placement experiences and learn from
+            students who have already been through the process.
+        </p>
+
+        <a href="#experiences" class="hero-btn">
+            Explore Experiences
+        </a>
+
+    </section>
+
+
+    <!-- Share Placement Experience Form -->
+    <section class="post-section" id="post-experience">
+
+        <h2>Share Your Placement Experience</h2>
+
+        <p>Help your juniors learn from your journey.</p>
+
+        <form id="experience-form">
+
+            <input
+                type="text"
+                id="companyName"
+                placeholder="Company Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="jobRole"
+                placeholder="Job Role"
+                required
+            >
+
+            <input
+                type="number"
+                id="package"
+                placeholder="Package (LPA)"
+                min="0"
+                step="any"
+            >
+
+            <input
+                type="number"
+                id="placementYear"
+                placeholder="Placement Year"
+                required
+            >
+
+            <textarea
+                id="experience"
+                placeholder="Describe your interview and placement experience"
+                rows="6"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Submit Experience
+            </button>
+
+        </form>
+
+        <p id="form-message"></p>
+
+    </section>
+
+
+    <!-- Placement Experiences -->
+    <main class="container" id="experiences">
+
+        <div class="section-heading">
+
+            <h2>Placement Experiences</h2>
+
+            <p>Learn from real student experiences.</p>
+
+        </div>
+
+        <p id="status">Loading placement experiences...</p>
+
+        <div id="experience-list" class="experience-grid"></div>
+
+
+        <!-- Individual Experience Details -->
+        <section id="experience-details" class="details hidden">
+
+            <button id="back-button" class="back-btn">
+                ← Back to all experiences
+            </button>
+
+            <div id="details-content"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Campus Connects. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
