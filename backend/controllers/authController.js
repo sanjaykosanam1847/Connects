@@ -118,4 +118,4 @@ res.status(200).json({
 module.exports = {
     registerStudent,
     loginStudent
-};
+};   
